@@ -66,7 +66,7 @@ sudo chown keycloak:keycloak /opt/keycloak/providers/mariadb-java-client.jar
 1. **Create and edit the configuration file:**
 
 ```bash
-sudo nano /opt/keycloak/conf/keycloak.conf
+sudo vi /opt/keycloak/conf/keycloak.conf
 ```
 
 2. **Add the following content (replace password accordingly):**
