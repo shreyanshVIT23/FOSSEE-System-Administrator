@@ -246,4 +246,4 @@ curl -H "Host: django.your_domain.com" https://127.0.0.1/ -k -v
 ## Final Result
 
 ![Django Website Final](../images/brave_4r29tz5gMq.png)
-![Django After Login](../images/brave_tXkBiixiZb.png)
+![Django After Login](../images/brave_Pr4bbj5cF2.png)
