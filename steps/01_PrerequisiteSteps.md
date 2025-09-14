@@ -120,3 +120,10 @@ Recommended answers:
 * Reload privilege tables now?: Y
 
 This completes the foundational setup, making your server secure and ready for deploying Keycloak and other applications.
+
+
+
+## Final Result Example:
+![Final Terminal Showcase After following this Guide](../images/WindowsTerminal_nDRSXTbtfd.png)
+![Final Terminal Showcase After following this Guide](../images/WindowsTerminal_MDbsNVkLVF.png)
+![Final Terminal Showcase After following this Guide](../images/WindowsTerminal_q7xIsN5R1v.png)

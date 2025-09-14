@@ -43,7 +43,7 @@ This section covers the necessary setup steps before proceeding with the main ta
      `C:\Users\<YourUsername>\.ssh\id_rsa.pub`
    * Open the `.pub` file and copy its content.
    * Paste it into the **SSH Key** section in DigitalOcean.
-6. Choose a plan: I selected the **\$6 plan** (1 GB RAM, 1 vCPU, 25 GB storage).
+6. Choose a plan: I selected the **\$6 plan** (2 GB RAM, 1 vCPU, 25 GB storage).
 7. Click **Create Droplet**. Your droplet is now created.
 
 ---
@@ -63,3 +63,7 @@ This section covers the necessary setup steps before proceeding with the main ta
 1. Copy the **Public IPv4 address** of your droplet.
 2. You can now proceed to the next step of the setup process.
 
+---
+
+## Final Result Example:
+![Droplet Dashboard](../images/brave_GSwnAjgHaA.png)
